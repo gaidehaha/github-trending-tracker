@@ -3562,5 +3562,13 @@
   "obsidianmd/obsidian-skills": {
     "firstSeen": "2026-11-26T17:15:33.215Z",
     "description": "Teach your agent to use Obsidian and open formats including Markdown, Bases, JSON Canvas."
+  },
+  "jiwoochris/artex-global": {
+    "firstSeen": "2026-12-04T04:44:44.466Z",
+    "description": "Global edition of ARTEX — an LLM multi-agent autonomous penetration-testing framework. English default, switchable to Korean/Chinese/Spanish/Japanese. For authorized, defensive and detection use only. (upstream: Autumn-27/ARTEX, AGPL-3.0)"
+  },
+  "Jakeschincariol/replica-skill": {
+    "firstSeen": "2026-12-04T04:44:55.682Z",
+    "description": "Eleven free Claude skills that clone any app: reverse-engineer it, rebuild it, test it for bugs, then fix what its users hate. Free, MIT."
   }
 }
