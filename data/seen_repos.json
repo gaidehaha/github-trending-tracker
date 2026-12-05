@@ -3606,5 +3606,17 @@
   "BitterSecurity/Decepticon": {
     "firstSeen": "2026-12-05T08:20:09.067Z",
     "description": "Autonomous Hacking Agent for Red Team"
+  },
+  "Niko1221/Strata": {
+    "firstSeen": "2026-12-05T18:21:54.585Z",
+    "description": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware."
+  },
+  "figma/mcp-server-guide": {
+    "firstSeen": "2026-12-05T18:21:54.585Z",
+    "description": "A guide on how to use the Figma MCP server"
+  },
+  "ArnasDon/wacrm": {
+    "firstSeen": "2026-12-05T18:21:54.585Z",
+    "description": "Self-hostable CRM template for WhatsApp — shared inbox, contacts, sales pipelines, broadcasts, and no-code automations. Fork it, brand it, host it."
   }
 }
