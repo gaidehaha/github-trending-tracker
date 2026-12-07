@@ -3626,5 +3626,9 @@
   "kunkundi/crossdesk": {
     "firstSeen": "2026-12-06T18:09:27.803Z",
     "description": "A lightweight, cross-platform remote desktop software with support for Web Client access | 一款支持 Web 客户端访问的轻量级跨平台远程桌面软件。"
+  },
+  "jesdga95/basalt": {
+    "firstSeen": "2026-12-07T00:33:46.959Z",
+    "description": "Local inference engine optimized for NVIDIA Blackwell"
   }
 }
