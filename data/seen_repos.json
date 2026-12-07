@@ -3630,5 +3630,25 @@
   "jesdga95/basalt": {
     "firstSeen": "2026-12-07T00:33:46.959Z",
     "description": "Local inference engine optimized for NVIDIA Blackwell"
+  },
+  "lukasz-madon/awesome-remote-job": {
+    "firstSeen": "2026-12-07T23:12:55.779Z",
+    "description": "A curated list of awesome remote jobs and resources. Inspired by https://github.com/vinta/awesome-python"
+  },
+  "flectar/mail": {
+    "firstSeen": "2026-12-07T23:12:55.779Z",
+    "description": "Built from the ground up for speed. Flectar Mail delivers native performance, instant startup, and about 20 MB of private memory at idle."
+  },
+  "jackwener/OpenCLI": {
+    "firstSeen": "2026-12-07T23:12:55.779Z",
+    "description": "Make Any Website into CLI &amp; Use your logged-in browser by AI agent."
+  },
+  "avelino/awesome-go": {
+    "firstSeen": "2026-12-07T23:12:55.779Z",
+    "description": "A curated list of awesome Go frameworks, libraries and software"
+  },
+  "nextlevelbuilder/ui-ux-pro-max-skill": {
+    "firstSeen": "2026-12-07T23:13:14.293Z",
+    "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms."
   }
 }
