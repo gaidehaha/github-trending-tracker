@@ -3650,5 +3650,29 @@
   "nextlevelbuilder/ui-ux-pro-max-skill": {
     "firstSeen": "2026-12-07T23:13:14.293Z",
     "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms."
+  },
+  "helm/helm": {
+    "firstSeen": "2026-12-08T11:11:37.964Z",
+    "description": "The Kubernetes Package Manager"
+  },
+  "prettier/prettier": {
+    "firstSeen": "2026-12-08T11:11:37.964Z",
+    "description": "Prettier is an opinionated code formatter."
+  },
+  "fluxcd/flux2": {
+    "firstSeen": "2026-12-08T11:11:37.964Z",
+    "description": "Open and extensible continuous delivery solution for Kubernetes. Powered by GitOps Toolkit."
+  },
+  "rancher/rancher": {
+    "firstSeen": "2026-12-08T11:11:37.964Z",
+    "description": "Complete container management platform"
+  },
+  "goharbor/harbor": {
+    "firstSeen": "2026-12-08T11:11:37.964Z",
+    "description": "Harbor is a CNCF graduated open-source container registry to manage container images and other OCI artifacts securely with policies, role-based access control, vulnerability scans and signing."
+  },
+  "grafana/loki": {
+    "firstSeen": "2026-12-08T11:11:37.964Z",
+    "description": "Like Prometheus, but for logs."
   }
 }
