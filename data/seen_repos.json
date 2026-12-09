@@ -3674,5 +3674,29 @@
   "grafana/loki": {
     "firstSeen": "2026-12-08T11:11:37.964Z",
     "description": "Like Prometheus, but for logs."
+  },
+  "hindsightai/hindsight": {
+    "firstSeen": "2026-12-09T11:55:06.176Z",
+    "description": "Hindsight: Agent Memory That Learns"
+  },
+  "PurpleDoubleD/locally-uncensored": {
+    "firstSeen": "2026-12-09T11:55:06.176Z",
+    "description": "The all-in-one local AI studio for your desktop: chat, image and video generation and a coding agent in one free, open source app. Windows and Linux. No Docker, no terminal, no cloud required."
+  },
+  "langbot-app/LangBot": {
+    "firstSeen": "2026-12-09T11:55:06.176Z",
+    "description": "Production-grade platform for building agentic IM bots - 生产级多平台智能机器人开发平台/ Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, deerflow"
+  },
+  "ethanplusai/sellbird": {
+    "firstSeen": "2026-12-09T11:55:06.176Z",
+    "description": "Sellbird (formerly Harvey): the open-source outreach platform that runs on your Claude or ChatGPT plan. Finds companies and decision makers, verifies emails, writes personal cold email, sends it and handles the replies."
+  },
+  "XiaomingX/ai-money-maker-handbook": {
+    "firstSeen": "2026-12-09T11:55:06.176Z",
+    "description": "ai副业赚钱大集合，教你如何利用ai做一些副业项目，赚取更多额外收益。The Ultimate Guide to Making Money with AI Side Hustles: Learn how to leverage AI for some cool side gigs and rake in some extra cash. Check out the English version for more insights."
+  },
+  "Asymptote-Labs/agent-beacon": {
+    "firstSeen": "2026-12-09T11:55:15.941Z",
+    "description": "The cross-harness, self-improving memory layer for AI agents. Join our community: https://discord.com/invite/zdNChS2fBu"
   }
 }
