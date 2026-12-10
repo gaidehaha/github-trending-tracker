@@ -3698,5 +3698,37 @@
   "Asymptote-Labs/agent-beacon": {
     "firstSeen": "2026-12-09T11:55:15.941Z",
     "description": "The cross-harness, self-improving memory layer for AI agents. Join our community: https://discord.com/invite/zdNChS2fBu"
+  },
+  "forcedotcom/sf-skills": {
+    "firstSeen": "2026-12-10T18:50:46.643Z",
+    "description": "Salesforce's curated collection of agent skills for building applications. Optimized for Agentforce Vibes, compatible with all AI tools."
+  },
+  "zed-industries/gpui": {
+    "firstSeen": "2026-12-10T18:50:46.643Z",
+    "description": "A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀"
+  },
+  "MiniMax-AI/minimax-code": {
+    "firstSeen": "2026-12-10T18:50:46.643Z",
+    "description": "MiniMax Code: Delivering Intelligence Under Cost and Attention Constraints"
+  },
+  "laravel/rust": {
+    "firstSeen": "2026-12-10T18:50:56.215Z",
+    "description": "Laravel Rust is a full-stack web framework for ambitious applications."
+  },
+  "laravel/rust-framework": {
+    "firstSeen": "2026-12-10T18:50:56.215Z",
+    "description": "Laravel is a web application framework for building ambitious applications. This is the framework implementation in Rust."
+  },
+  "BaaRai/ARTEX": {
+    "firstSeen": "2026-12-10T18:51:06.354Z",
+    "description": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0."
+  },
+  "lemomo-ai/lemo-opuscar": {
+    "firstSeen": "2026-12-10T18:51:06.354Z",
+    "description": "A toolbox of film styles made in code for Claude Code: 99 ready to use, and your own. Each style is a style prompt plus a demo film made entirely in code by Claude Opus 5.5, with no video model. By Lemomo. · 一套用代码做片的风格工具箱：99 种现成风格，也能做出你自己的"
+  },
+  "arjun988/blender-skills": {
+    "firstSeen": "2026-12-10T18:51:06.354Z",
+    "description": "94 specialist Blender skills for Cursor, Claude Code, Kiro &amp; Codex -&gt; MCP-powered production pipeline from blockout to engine export."
   }
 }
