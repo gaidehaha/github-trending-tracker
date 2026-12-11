@@ -3730,5 +3730,25 @@
   "arjun988/blender-skills": {
     "firstSeen": "2026-12-10T18:51:06.354Z",
     "description": "94 specialist Blender skills for Cursor, Claude Code, Kiro &amp; Codex -&gt; MCP-powered production pipeline from blockout to engine export."
+  },
+  "KKKKhazix/khazix-skills": {
+    "firstSeen": "2026-12-11T11:06:01.680Z",
+    "description": "数字生命卡兹克开源的 AI Skills 合集 | agent-cast（多模型协作）、leader、storage-analyzer、aihot、neat-freak、hv-analysis、khazix-writer — Claude Code, Codex &amp; 40+ agents"
+  },
+  "MervinPraison/PraisonAI": {
+    "firstSeen": "2026-12-11T11:06:01.680Z",
+    "description": "Private AI agents for highly regulated teams, and for anyone who wants AI on their own computer. Open-source Python agent framework that runs fully offline."
+  },
+  "weave-os/router": {
+    "firstSeen": "2026-12-11T11:06:01.680Z",
+    "description": "Model router for agentic systems. Routes every prompt to the right model in &lt;50ms. Cut costs 40-70% with just an endpoint change."
+  },
+  "PathOfBuildingCommunity/PathOfBuilding-PoE2": {
+    "firstSeen": "2026-12-11T11:06:01.680Z",
+    "description": ""
+  },
+  "dmtrKovalenko/fframes": {
+    "firstSeen": "2026-12-11T11:06:11.583Z",
+    "description": "programmatic video rendering framework that is actually fast"
   }
 }
