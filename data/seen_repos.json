@@ -3754,5 +3754,13 @@
   "twobirdsfly/Hentai-Park": {
     "firstSeen": "2026-12-12T22:40:04.797Z",
     "description": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls"
+  },
+  "antoniaci/blackbird": {
+    "firstSeen": "2026-12-13T13:47:33.565Z",
+    "description": "An OSINT tool to search for accounts by username and email in social networks."
+  },
+  "abhinavxd/libredesk": {
+    "firstSeen": "2026-12-13T13:47:33.565Z",
+    "description": "Open-source, self-hosted customer support desk in a single binary. A lightweight alternative to Intercom, Zendesk, Chatwoot."
   }
 }
