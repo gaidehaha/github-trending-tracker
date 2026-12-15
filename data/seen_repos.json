@@ -3762,5 +3762,25 @@
   "abhinavxd/libredesk": {
     "firstSeen": "2026-12-13T13:47:33.565Z",
     "description": "Open-source, self-hosted customer support desk in a single binary. A lightweight alternative to Intercom, Zendesk, Chatwoot."
+  },
+  "horizon-rust/horizon": {
+    "firstSeen": "2026-12-15T02:33:17.448Z",
+    "description": "Minecraft 26.3 rewritten in Rust."
+  },
+  "qbittorrent/qBittorrent": {
+    "firstSeen": "2026-12-15T02:33:17.448Z",
+    "description": "qBittorrent BitTorrent client"
+  },
+  "openai/openai-cookbook": {
+    "firstSeen": "2026-12-15T02:33:17.448Z",
+    "description": "Examples and guides for using the OpenAI API"
+  },
+  "Genymobile/scrcpy": {
+    "firstSeen": "2026-12-15T02:33:17.448Z",
+    "description": "Display and control your Android device"
+  },
+  "EL4CTEO/blender-skills": {
+    "firstSeen": "2026-12-15T02:33:36.125Z",
+    "description": "Professional Blender 5.3 workflows as Agent Skills for Claude Code, Codex, Gemini CLI, Copilot and Cursor: modeling, UVs, PBR, baking, rigging, animation, export and QA."
   }
 }
