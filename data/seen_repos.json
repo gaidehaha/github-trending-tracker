@@ -3802,5 +3802,9 @@
   "MengTo/Skills": {
     "firstSeen": "2026-12-16T11:54:41.553Z",
     "description": "Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents"
+  },
+  "google-gemini/gemini-skills": {
+    "firstSeen": "2026-12-17T18:01:03.539Z",
+    "description": "Skills for the Gemini API, SDK and model/agent interactions"
   }
 }
