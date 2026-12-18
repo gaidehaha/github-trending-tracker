@@ -3806,5 +3806,25 @@
   "google-gemini/gemini-skills": {
     "firstSeen": "2026-12-17T18:01:03.539Z",
     "description": "Skills for the Gemini API, SDK and model/agent interactions"
+  },
+  "Leonxlnx/cinetic": {
+    "firstSeen": "2026-12-18T13:15:52.251Z",
+    "description": "Cinematic launch films and motion design from code, directed by your coding agent."
+  },
+  "unitycatalog/unitycatalog": {
+    "firstSeen": "2026-12-18T13:15:52.252Z",
+    "description": "Open, Multi-modal Catalog for Data &amp; AI"
+  },
+  "fastrepl/anarlog": {
+    "firstSeen": "2026-12-18T13:15:52.252Z",
+    "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK &amp; native Rust/GPUI alternative to Granola."
+  },
+  "NVIDIA/physicsnemo": {
+    "firstSeen": "2026-12-18T13:15:52.252Z",
+    "description": "PhysicsNeMo is an open-source framework for researching, implementing, training, and deploying state-of-the-art Physics-AI models"
+  },
+  "Ray-lea/Argus": {
+    "firstSeen": "2026-12-18T13:16:00.477Z",
+    "description": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit."
   }
 }
