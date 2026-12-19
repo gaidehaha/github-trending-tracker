@@ -3826,5 +3826,21 @@
   "Ray-lea/Argus": {
     "firstSeen": "2026-12-18T13:16:00.477Z",
     "description": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit."
+  },
+  "google/GNM": {
+    "firstSeen": "2026-12-19T17:15:01.051Z",
+    "description": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head."
+  },
+  "HiveForensics-AI/knolo-core": {
+    "firstSeen": "2026-12-19T17:15:01.051Z",
+    "description": "The open framework AI agents use to share knowledge with one another. Pack knowledge into a portable, verifiable Knowledge Image, pin it by digest, mount it locally over MCP, and prove what was used. Local-first, deterministic, no vector DB required."
+  },
+  "0x4m4/hexstrike-ai": {
+    "firstSeen": "2026-12-19T17:15:01.051Z",
+    "description": "HexStrike AI MCP Agents is an advanced MCP server that lets AI agents (Claude, GPT, Copilot, etc.) autonomously run 150+ cybersecurity tools for automated pentesting, vulnerability discovery, bug bounty automation, and security research. Seamlessly bridge LLMs with real-world offensive security capabilities."
+  },
+  "seemoo-lab/openhaystack": {
+    "firstSeen": "2026-12-19T17:15:01.051Z",
+    "description": "Build your own 'AirTags' 🏷 today! Framework for tracking personal Bluetooth devices via Apple's massive Find My network."
   }
 }
