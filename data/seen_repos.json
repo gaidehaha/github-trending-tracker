@@ -3842,5 +3842,13 @@
   "seemoo-lab/openhaystack": {
     "firstSeen": "2026-12-19T17:15:01.051Z",
     "description": "Build your own 'AirTags' 🏷 today! Framework for tracking personal Bluetooth devices via Apple's massive Find My network."
+  },
+  "google-research/harness2": {
+    "firstSeen": "2026-12-20T19:32:41.699Z",
+    "description": ""
+  },
+  "openhackai/OpenHack": {
+    "firstSeen": "2026-12-20T19:32:41.699Z",
+    "description": "The #1 Open Source Pentest Harness"
   }
 }
