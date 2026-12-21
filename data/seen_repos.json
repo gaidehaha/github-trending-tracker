@@ -3850,5 +3850,9 @@
   "openhackai/OpenHack": {
     "firstSeen": "2026-12-20T19:32:41.699Z",
     "description": "The #1 Open Source Pentest Harness"
+  },
+  "ZigZagBoi1/V14.00-v14.23-Research": {
+    "firstSeen": "2026-12-21T00:39:38.451Z",
+    "description": "开源PS5 14.00 Kernal R/W V14.00-14.23越狱研究。内核读/写已完成。克隆它并构建您自己的。"
   }
 }
