@@ -3854,5 +3854,17 @@
   "ZigZagBoi1/V14.00-v14.23-Research": {
     "firstSeen": "2026-12-21T00:39:38.451Z",
     "description": "开源PS5 14.00 Kernal R/W V14.00-14.23越狱研究。内核读/写已完成。克隆它并构建您自己的。"
+  },
+  "NVIDIA/garak": {
+    "firstSeen": "2026-12-21T11:06:56.027Z",
+    "description": "LLM漏洞扫描器"
+  },
+  "HuskerMinion/techo5": {
+    "firstSeen": "2026-12-21T11:06:56.028Z",
+    "description": "Echo Show 5 第一代和第二代的开放固件：Alpine Linux 而不是 Android，没有 Alexa。本地 Home Assistant 语音卫星，带有自己的触摸屏、设备唤醒词、SSH 和 A/B 无线更新。"
+  },
+  "deepseek-ai/3FS": {
+    "firstSeen": "2026-12-21T11:06:56.028Z",
+    "description": "高性能分布式文件系统，旨在解决人工智能训练和推理工作负载的挑战。"
   }
 }
