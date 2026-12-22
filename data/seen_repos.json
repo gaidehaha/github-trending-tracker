@@ -3866,5 +3866,25 @@
   "deepseek-ai/3FS": {
     "firstSeen": "2026-12-21T11:06:56.028Z",
     "description": "高性能分布式文件系统，旨在解决人工智能训练和推理工作负载的挑战。"
+  },
+  "NVIDIA/NOCA": {
+    "firstSeen": "2026-12-22T10:41:52.057Z",
+    "description": "NVIDIA 开放计算机代理 (NOCA)：计算机使用代理和 CLI，用于隔离目标计算机上的桌面、浏览器和终端工作流程。"
+  },
+  "kalil0321/reverse-api-engineer": {
+    "firstSeen": "2026-12-22T10:41:52.057Z",
+    "description": "将任何网站逆向工程化为类型化 API 客户端。适用于 Claude Code、Codex、Cursor 和 OpenCode。"
+  },
+  "twbs/bootstrap": {
+    "firstSeen": "2026-12-22T10:41:52.057Z",
+    "description": "最流行的 HTML、CSS 和 JavaScript 框架，用于在 Web 上开发响应式、移动优先的项目。"
+  },
+  "Jakubantalik/transitions.dev": {
+    "firstSeen": "2026-12-22T10:41:52.057Z",
+    "description": "UI 动作代理，一个包含 43 多个精心设计的过渡的库，是一项适合您的工作流程的技能。"
+  },
+  "hacksider/Deep-Live-Cam": {
+    "firstSeen": "2026-12-22T10:41:52.057Z",
+    "description": "仅使用单个图像进行实时换脸和一键视频深度换脸"
   }
 }
