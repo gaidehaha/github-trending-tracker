@@ -3886,5 +3886,45 @@
   "hacksider/Deep-Live-Cam": {
     "firstSeen": "2026-12-22T10:41:52.057Z",
     "description": "仅使用单个图像进行实时换脸和一键视频深度换脸"
+  },
+  "mlflow/mlflow": {
+    "firstSeen": "2026-12-24T01:47:44.764Z",
+    "description": "The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applications while controlling costs and managing access to models and data."
+  },
+  "pydantic/pydantic": {
+    "firstSeen": "2026-12-24T01:47:44.764Z",
+    "description": "Data validation using Python type hints"
+  },
+  "apache/kafka": {
+    "firstSeen": "2026-12-24T01:47:44.764Z",
+    "description": "Apache Kafka - A distributed event streaming platform"
+  },
+  "dmlc/xgboost": {
+    "firstSeen": "2026-12-24T01:47:44.764Z",
+    "description": "Scalable, Portable and Distributed Gradient Boosting (GBDT, GBRT or GBM) Library, for Python, R, Java, Scala, C and more. Runs on single machine, Hadoop, Spark, Dask, Flink and DataFlow"
+  },
+  "electron/electron": {
+    "firstSeen": "2026-12-24T01:47:44.764Z",
+    "description": "Build cross-platform desktop apps with JavaScript, HTML, and CSS"
+  },
+  "eslint/eslint": {
+    "firstSeen": "2026-12-24T01:47:44.764Z",
+    "description": "Find and fix problems in your JavaScript code."
+  },
+  "gohugoio/hugo": {
+    "firstSeen": "2026-12-24T01:47:44.764Z",
+    "description": "The world’s fastest framework for building websites."
+  },
+  "mongodb/mongo": {
+    "firstSeen": "2026-12-24T01:47:44.764Z",
+    "description": "The MongoDB Database"
+  },
+  "mrdoob/three.js": {
+    "firstSeen": "2026-12-24T01:47:44.765Z",
+    "description": "JavaScript 3D Library."
+  },
+  "evanw/esbuild": {
+    "firstSeen": "2026-12-24T01:47:44.765Z",
+    "description": "An extremely fast bundler for the web"
   }
 }
