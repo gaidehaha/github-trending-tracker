@@ -3926,5 +3926,29 @@
   "evanw/esbuild": {
     "firstSeen": "2026-12-24T01:47:44.765Z",
     "description": "An extremely fast bundler for the web"
+  },
+  "google-gemini/demolab": {
+    "firstSeen": "2026-12-24T19:11:20.470Z",
+    "description": "Skills, prompts, and scripts used to build and reproduce Gemini model demos"
+  },
+  "anthropics/sandbox-runtime": {
+    "firstSeen": "2026-12-24T19:11:20.470Z",
+    "description": "A lightweight sandboxing tool for enforcing filesystem and network restrictions on arbitrary processes at the OS level, without requiring a container."
+  },
+  "pydantic/monty": {
+    "firstSeen": "2026-12-24T19:11:20.470Z",
+    "description": "A secure Python sandbox, written in Rust, for code written by AI."
+  },
+  "x119/OpenIHU": {
+    "firstSeen": "2026-12-24T19:11:20.470Z",
+    "description": "Take control of your Volvo."
+  },
+  "anomalyco/rune": {
+    "firstSeen": "2026-12-24T19:11:29.051Z",
+    "description": "Rune: Native UI framework"
+  },
+  "wondelai/skills": {
+    "firstSeen": "2026-12-24T19:11:39.149Z",
+    "description": "Wondel.ai Agent Skills — Business, Marketing, UX &amp; Coding Frameworks from Bestselling Books. 50 skills + 12 guided journeys for Claude Code, Codex, Cursor &amp; other agentskills.io agents."
   }
 }
