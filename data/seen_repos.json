@@ -3950,5 +3950,25 @@
   "wondelai/skills": {
     "firstSeen": "2026-12-24T19:11:39.149Z",
     "description": "Wondel.ai Agent Skills — Business, Marketing, UX &amp; Coding Frameworks from Bestselling Books. 50 skills + 12 guided journeys for Claude Code, Codex, Cursor &amp; other agentskills.io agents."
+  },
+  "ccch1mneyyy/dsh-Go": {
+    "firstSeen": "2026-12-25T11:00:05.225Z",
+    "description": "dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。"
+  },
+  "Gamer92000/echo-dot-assist": {
+    "firstSeen": "2026-12-25T11:00:05.225Z",
+    "description": "Turn Amazon Echos (Echo Dot 3, Echo Dot 2, Echo 2) into local Home Assistant voice satellites. Keeps Amazon's mic processing and wake word engine, replaces Alexa with a small C daemon speaking ESPHome or Wyoming. Multiroom music via Music Assistant, Bluetooth speaker and proxy, no cloud."
+  },
+  "ccch1mneyyy/dsh-TUI": {
+    "firstSeen": "2026-12-25T11:00:05.225Z",
+    "description": "DSH's officially top-recommended TUI plugin — high performance, low overhead, cute pixel whale, smooth mouse interaction. One-command install via npm. / DSH 官方首推的 TUI 插件，高性能低占用，可爱像素鲸鱼，流畅鼠标交互，npm 一键安装"
+  },
+  "armanlife/arman-vpn-client": {
+    "firstSeen": "2026-12-25T11:00:05.225Z",
+    "description": "Unofficial Firefox VPN client for Android, Windows, macOS, and Linux. Works with your Mozilla account."
+  },
+  "0x0funky/agent-sprite-forge": {
+    "firstSeen": "2026-12-25T11:00:05.225Z",
+    "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser."
   }
 }
