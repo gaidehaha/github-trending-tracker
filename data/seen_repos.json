@@ -3970,5 +3970,17 @@
   "0x0funky/agent-sprite-forge": {
     "firstSeen": "2026-12-25T11:00:05.225Z",
     "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser."
+  },
+  "google/or-tools": {
+    "firstSeen": "2026-12-26T17:48:59.499Z",
+    "description": "Google's Operations Research tools:"
+  },
+  "future-agi/future-agi": {
+    "firstSeen": "2026-12-26T17:48:59.499Z",
+    "description": "Open-source, end-to-end platform for evaluating, observing, and improving LLM and AI agent applications. Tracing · Evals · Simulations · Datasets · Gateway · Guardrails. Self-hostable. Apache 2.0."
+  },
+  "RxinnotRstar/Rxinns-video-museum": {
+    "firstSeen": "2026-12-26T17:48:59.499Z",
+    "description": "收录某些奇怪的视频。"
   }
 }
