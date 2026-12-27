@@ -3998,5 +3998,9 @@
   "Wan-Video/Wan2.2": {
     "firstSeen": "2026-12-27T13:53:24.281Z",
     "description": "Wan：开放且先进的大规模视频生成模型"
+  },
+  "yushui2022/Moltskin-Browser": {
+    "firstSeen": "2026-12-27T19:57:56.778Z",
+    "description": "Open-source anti-detect fingerprint browser built on patched Chromium — isolated profiles, proxies &amp; local runtime for AI agents (Claude, GPT/Codex, Antigravity &amp; MCP)."
   }
 }
