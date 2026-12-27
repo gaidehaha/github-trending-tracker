@@ -3982,5 +3982,21 @@
   "RxinnotRstar/Rxinns-video-museum": {
     "firstSeen": "2026-12-26T17:48:59.499Z",
     "description": "收录某些奇怪的视频。"
+  },
+  "HeyPuter/everything": {
+    "firstSeen": "2026-12-27T13:53:16.013Z",
+    "description": "我们正在从头开始重建和开源世界软件。"
+  },
+  "lusor-ai/lusor": {
+    "firstSeen": "2026-12-27T13:53:16.013Z",
+    "description": "将座席带到移动设备上。在云中大规模部署真实的 iPhone 和 Android 设备。"
+  },
+  "NVIDIA/warp": {
+    "firstSeen": "2026-12-27T13:53:16.014Z",
+    "description": "用于 GPU 加速模拟、机器人和机器学习的 Python 框架。"
+  },
+  "Wan-Video/Wan2.2": {
+    "firstSeen": "2026-12-27T13:53:24.281Z",
+    "description": "Wan：开放且先进的大规模视频生成模型"
   }
 }
