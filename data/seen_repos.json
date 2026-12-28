@@ -4002,5 +4002,9 @@
   "yushui2022/Moltskin-Browser": {
     "firstSeen": "2026-12-27T19:57:56.778Z",
     "description": "Open-source anti-detect fingerprint browser built on patched Chromium — isolated profiles, proxies &amp; local runtime for AI agents (Claude, GPT/Codex, Antigravity &amp; MCP)."
+  },
+  "thisnick/agent-wechat": {
+    "firstSeen": "2026-12-28T12:18:56.241Z",
+    "description": "Open source WeChat client alternative for desktop, CLI, API &amp; AI agents (OpenClaw) · 开源微信客户端"
   }
 }
