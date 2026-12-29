@@ -4006,5 +4006,9 @@
   "thisnick/agent-wechat": {
     "firstSeen": "2026-12-28T12:18:56.241Z",
     "description": "Open source WeChat client alternative for desktop, CLI, API &amp; AI agents (OpenClaw) · 开源微信客户端"
+  },
+  "shinyobjectz/raea": {
+    "firstSeen": "2026-12-29T15:29:17.458Z",
+    "description": "Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games as React and TypeScript, rendered on your own GPU. Rust + Bevy, macOS, Linux and Windows."
   }
 }
