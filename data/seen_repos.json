@@ -4010,5 +4010,13 @@
   "shinyobjectz/raea": {
     "firstSeen": "2026-12-29T15:29:17.458Z",
     "description": "Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games as React and TypeScript, rendered on your own GPU. Rust + Bevy, macOS, Linux and Windows."
+  },
+  "physicsdolphin/nv-uefi-unlocker": {
+    "firstSeen": "2026-12-30T17:15:18.828Z",
+    "description": "UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -&gt; FWSEC/WPR2 -&gt; signed Booter -&gt; general-purpose arbitrary-PLM-attack falcgen-payload. Verified on most RTX 20 30 40 &amp; GTX 16 Series."
+  },
+  "anhao/ai-pose-gallery-zh": {
+    "firstSeen": "2026-12-30T17:15:26.110Z",
+    "description": "Open-source AI Character Reference Workbench &amp; ComfyUI Plugin — 4-in-1 gallery with 1,000 Original Character Sheets (3-view + outfit breakdown), Pose (Depth), Costume &amp; Portrait + GPT Image, Gemini, Qwen, Doubao, PixAI &amp; ComfyUI Studio (中文 / EN / ไทย)"
   }
 }
