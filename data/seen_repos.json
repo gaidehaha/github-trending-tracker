@@ -4018,5 +4018,13 @@
   "anhao/ai-pose-gallery-zh": {
     "firstSeen": "2026-12-30T17:15:26.110Z",
     "description": "Open-source AI Character Reference Workbench &amp; ComfyUI Plugin — 4-in-1 gallery with 1,000 Original Character Sheets (3-view + outfit breakdown), Pose (Depth), Costume &amp; Portrait + GPT Image, Gemini, Qwen, Doubao, PixAI &amp; ComfyUI Studio (中文 / EN / ไทย)"
+  },
+  "hatchet-dev/hatchet": {
+    "firstSeen": "2026-12-31T17:28:18.578Z",
+    "description": "🪓 An orchestration engine for background tasks, AI agents, and durable workflows"
+  },
+  "OpenBMB/MiniCPM-o": {
+    "firstSeen": "2026-12-31T17:28:18.579Z",
+    "description": "See, listen, and speak while thinking and acting."
   }
 }
