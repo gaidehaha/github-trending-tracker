@@ -4026,5 +4026,9 @@
   "OpenBMB/MiniCPM-o": {
     "firstSeen": "2026-12-31T17:28:18.579Z",
     "description": "See, listen, and speak while thinking and acting."
+  },
+  "artemnovitckii/claude-animation-skills": {
+    "firstSeen": "2027-01-01T07:32:40.051Z",
+    "description": "Sixteen Claude Code skills that make animations for reels, no footage needed: PS2, Sims, Roblox, Anthropic, Vox, low-poly, Minecraft, Kurzgesagt and more. Type a skill name and your idea."
   }
 }
