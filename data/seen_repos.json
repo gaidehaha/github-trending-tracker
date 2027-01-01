@@ -4030,5 +4030,17 @@
   "artemnovitckii/claude-animation-skills": {
     "firstSeen": "2027-01-01T07:32:40.051Z",
     "description": "Sixteen Claude Code skills that make animations for reels, no footage needed: PS2, Sims, Roblox, Anthropic, Vox, low-poly, Minecraft, Kurzgesagt and more. Type a skill name and your idea."
+  },
+  "t8y2/motty": {
+    "firstSeen": "2027-01-01T17:40:37.348Z",
+    "description": "SSH, SFTP, port forwarding, VNC/RDP, AI assistant and MCP in one native window — Go desktop app on Viva, no webview. Also runs in a browser via Docker."
+  },
+  "google/osv-scanner": {
+    "firstSeen": "2027-01-01T17:40:37.348Z",
+    "description": "Vulnerability scanner written in Go which uses the data provided by https://osv.dev"
+  },
+  "DavidHDev/react-bits": {
+    "firstSeen": "2027-01-01T17:40:37.348Z",
+    "description": "The largest open-source library of animated, interactive, and customizable React &amp; Next.js components for building standout web products and experiences. Built for humans and AI agents."
   }
 }
